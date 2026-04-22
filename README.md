@@ -1,1 +1,0 @@
-自己写的，用visualstudio2022打开，然后设置primleditor为启动项，运行。
